@@ -61,6 +61,12 @@ else:
         
         print(f"{menu["name"]} x {menu["count"]} = {menu["count"]*menu["price"]}원")
 
-print(f"합계:{total}원")
+print(f"합계: {total}원")
 
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
+if total > 10000:
+    discount = int(total * 0.1)
+    total = total - discount
+    print(f"할인: -{discount}원")
+
+print(f"결제 금액: {total}원")
